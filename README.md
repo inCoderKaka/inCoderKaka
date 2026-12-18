@@ -1,6 +1,6 @@
-## Hi, I'm Arun Kalaga
+## Hi, I'm Arun K
 
-**Software Engineer 2 (Full Stack) at Qualcomm** · ex-Amazon SDE intern · NIT Jamshedpur '21 · Bengaluru, India
+**Software Engineer 2 (Full Stack) at Qualcomm** · ex-Amazon software developer intern · NIT Jamshedpur '21 · Bengaluru, India
 
 I build backend systems that run at scale in Java/Spring Boot and Python, and front-ends in React and Next.js. On my own time I build AI systems that are measured, not just demoed.
 
@@ -34,6 +34,6 @@ I build backend systems that run at scale in Java/Spring Boot and Python, and fr
 
 ### Also
 
-- 📄 Published: [*IoT Integrated Smart Electricity Grid Using PLC*](https://link.springer.com/chapter/10.1007/978-981-15-8815-0_21) (Springer, 2020)
+- 📄 Published: [*IoT-integrated Smart Grid Using PLC and NodeMCU*](https://link.springer.com/chapter/10.1007/978-981-15-8815-0_21) (Springer, 2020)
 - 🧩 400+ problems solved on [LeetCode](https://leetcode.com/u/kakarun1908)
 - 💼 Open to backend, full-stack, frontend and AI-focused SWE roles (Bengaluru · anywhere in India · remote)
