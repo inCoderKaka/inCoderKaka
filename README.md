@@ -8,8 +8,9 @@ I build backend systems that run at scale in Java/Spring Boot and Python, and fr
 
 ### At work
 
-- I own 3 distributed systems (>25 microservices) in a global device-telemetry ingestion platform.
-- I cut API latency by **98%** (45 s → 0.5 s) and a critical database job from **30 to 4 minutes**.
+- I designed the streaming ingestion service (Spring Batch, Kafka, TimescaleDB) that became my platform's sole source of reporting data, then took its failure rate from **5% to 0%**.
+- I cut a dashboard's page load from **30 s to 1 s** and a critical API query from **30 to 4 minutes**.
+- I built AI-assisted device diagnostics that cut inactive field-trial devices from **25% to 10%**.
 - I brought production bug-resolution time from **~3 days to 2 hours** while holding **99.9% availability**.
 
 ### Things I've built
@@ -29,7 +30,7 @@ I build backend systems that run at scale in Java/Spring Boot and Python, and fr
 
 **Backend:** Java · Spring Boot · Python · FastAPI · Go · Kafka · Redis · PostgreSQL · MySQL
 **Frontend:** React · Next.js · TypeScript · Tailwind CSS · Vite
-**Cloud & DevOps:** AWS · GCP · Docker · Kubernetes · Jenkins · GitHub Actions · Vercel · Supabase · Fly.io
+**Cloud & DevOps:** AWS · Google Cloud APIs (Gemini, Drive, Cloud Storage) · Docker · Kubernetes · Jenkins · GitHub Actions · Vercel · Supabase · Fly.io
 **AI:** LangGraph · RAG · pgvector · LLM evals · MCP · PyTorch · quantization · LoRA
 
 ### Also
